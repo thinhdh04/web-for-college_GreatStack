@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>University Website Design - Easy Tutorials</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+<body>
+    <section class="sub-header">
+        <nav>
+            <a href="index.html"><img src="images/logo.png"></a>
+            <div class="nav-links" id="navLinks">
+                <i class="fas fa-times" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="">HOME</a></li>
+                    <li><a href="">ABOUT</a></li>
+                    <li><a href="">COURSE</a></li>
+                    <li><a href="">BLOG</a></li>
+                    <li><a href="">CONTACT</a></li>
+                </ul>
+            </div>
+            <i class="fas fa-bars" onclick="showMenu()"></i>
+        </nav>
+        <h1>Our certificate & online programs for 2025</h1>
+    </section>
+
+    <!-- blog page content -->
+
+    <section class="blog-content">
+        <div class="row">
+            <div class="blog-left">
+                <img src="images/certificate.jpg">
+                <h2>Our certificate & online programs for 2025</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nisi amet nihil unde voluptatem in qui? Earum expedita quaerat at, quisquam omnis, cumque autem possimus ex eligendi fugit, quos ipsa rerum.</p>
+                <br>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cupiditate magni magnam inventore nulla alias dicta officia dolorum voluptatem repellat, voluptates maxime harum! Cum corporis reprehenderit autem commodi aliquam facilis voluptate, eum provident soluta, totam ducimus veniam vero pariatur unde consectetur. Possimus, amet dolorum totam facilis ab dicta sit et iusto delectus perspiciatis laudantium sint adipisci, blanditiis aut molestiae alias accusamus?</p>
+                <br>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Qui cum molestiae eum beatae iure incidunt ducimus iste debitis inventore esse ipsam quae sapiente veniam laborum officiis tempora rerum quisquam, nisi recusandae veritatis ab magni temporibus nulla reiciendis! Vel quam debitis quis velit aspernatur culpa amet, fugit ratione dolorum inventore quia nesciunt recusandae. Incidunt ad dolor soluta explicabo ducimus, fuga magni!</p>
+                <br>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Facere nisi, aspernatur cupiditate rerum, impedit nobis itaque ipsa in esse architecto culpa libero fugiat necessitatibus beatae. Esse, dolor quos sit facere quam est perferendis ea quod illo! Provident aliquid quaerat quod.</p>
+            </div>
+            <div class="blog-right">
+                <h3>Post Categories</h3>
+                <div>
+                    <span>Business analytics</span>
+                    <span>21</span>
+                </div>
+                <div>
+                    <span>Data science</span>
+                    <span>28</span>
+                </div>
+                <div>
+                    <span>M</span>
+                    <span>21</span>
+                </div>
+                <div>
+                    <span>Business analytics</span>
+                    <span>21</span>
+                </div>
+                <div>
+                    <span>Business analytics</span>
+                    <span>21</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+     <!-- footer -->
+
+     <section class="footer">
+        <h4>About us</h4>
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Distinctio vitae deserunt, minus nobis <br> odio adipisci dolorum illum quisquam quos optio.</p>
+        <div class="icons">
+            <i class="fab fa-facebook-f"></i>
+            <i class="fab fa-twitter"></i>
+            <i class="fab fa-instagram"></i>
+            <i class="fab fa-linkedin-in"></i>
+        </div>
+        <p>Made with <i class="far fa-heart"></i> by Easy tutorials</p>
+     </section>
+
+    <!-- JavaScript for Toggle Menu  -->
+    <script>
+        var navLinks = document.getElementById("navLinks");
+        function showMenu(){
+            navLinks.style.right = "0";
+        }
+        function hideMenu(){
+            navLinks.style.right = "-200px";
+        }
+    </script>
+</body>
+</html>
